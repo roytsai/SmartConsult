@@ -1,0 +1,20 @@
+name: smart_consult
+description: A new Flutter package for SmartConsult with frontend and backend views.
+version: 0.0.1
+publish_to: 'none' # 若要發布到 pub.dev，請移除此行
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
